@@ -31,7 +31,6 @@ Each contribution is accepted in multiple languages. You can contribute in your 
 ## 📌 Quick Links
 
 - [Contribution Guide](./Contribution-Guide)
-- [Folder Structure](./Folder-Structure)
 - [How to Join](./How-to-Join)
 - [FAQ](./FAQ)
 
