@@ -18,7 +18,7 @@ Welcome! We’re thrilled that you want to contribute to Creative Dev Hub.
 
 - Language folders use ISO codes (`en`, `tr`, `de`, `es`, etc.)
 - Place your file in the correct **category folder** under your language folder:
-  - `discussions/`, `journals/`, `book-club/`, `mentorship/`, `culture-fun/`, `hackathons-challenges/`
+  - `discussions/`, `journals/`, `book-club/`, `mentorship/`, `culture/`, `hackathons/`
 
 ---
 
