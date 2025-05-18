@@ -58,7 +58,7 @@ Katkı sağlamak mı istiyorsunuz? Harika! Aşağıdaki adımları izleyerek ba�
 
 - Dil klasörleri: `en`, `tr`, `de`, `es` gibi ISO kodları kullanılmalı
 - İçeriği uygun kategori klasörüne koyun:  
-  `discussions/`, `journals/`, `book-club/`, `mentorship/`, `culture-fun/`, `hackathons-challenges/`
+  `discussions/`, `journals/`, `book-club/`, `mentorship/`, `culture/`, `hackathons/`
 
 ---
 
