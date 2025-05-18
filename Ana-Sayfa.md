@@ -25,7 +25,6 @@ Tüm içerikler çok dilli olarak kabul edilir. İster İngilizce ister kendi an
 ## 📌 Hızlı Erişim Linkleri
 
 - [Katkı Rehberi](./Contribution-Guide)
-- [Klasör Yapısı](./Folder-Structure)
 - [Nasıl Katılırım](./How-to-Join)
 - [SSS](./FAQ)
 
